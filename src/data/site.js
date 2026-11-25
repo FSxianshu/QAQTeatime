@@ -18,6 +18,8 @@ function resolveAsset(assets, filename) {
 const releaseDownloadBase =
   'https://github.com/FSxianshu/QAQTeatime/releases/download/downloads-v1'
 
+const localDownloadBase = `${import.meta.env.BASE_URL}downloads`
+
 export const navItems = [
   { id: 'home', label: 'Home' },
   { id: 'commission', label: 'Commission' },
@@ -31,7 +33,7 @@ export const profile = {
   role: '歌声合成相关个人站点',
   intro: '',
   email: 'FSxianshu@163.com',
-  updatedAt: '2026.11.18',
+  updatedAt: '2026.11.25',
   bannerCredit: '背景画师 · 武内崇',
   focusAreas: [
     {
@@ -53,6 +55,16 @@ export const profile = {
 }
 
 const projectRecords = [
+  {
+    id: 'pi-ju-wo',
+    title: '譬如我',
+    coverFile: '譬如我.jpg',
+    description: '工程内含 SVP、USTX、UST、MIDI、伴奏与示例音频。',
+    formats: ['SVP', 'USTX', 'MIDI'],
+    size: '7.0 MB',
+    updated: '2026.11.25',
+    href: `${localDownloadBase}/譬如我.zip`,
+  },
   {
     id: 'uchuu-no-fushigi',
     title: 'うちゅうのふしぎ',
@@ -137,7 +149,7 @@ const projectRecords = [
 ]
 
 export const engineeringFiles = projectRecords.map((project, index) => {
-  const href = `${releaseDownloadBase}/${project.id}.zip`
+  const href = project.href ?? `${releaseDownloadBase}/${project.id}.zip`
 
   return {
     ...project,
