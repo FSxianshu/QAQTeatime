@@ -33,7 +33,7 @@ export const profile = {
   role: '歌声合成相关个人站点',
   intro: '',
   email: 'FSxianshu@163.com',
-  updatedAt: '2026.11.25',
+  updatedAt: '2026.11.28',
   bannerCredit: '背景画师 · 武内崇',
   focusAreas: [
     {
@@ -55,6 +55,26 @@ export const profile = {
 }
 
 const projectRecords = [
+  {
+    id: 'white-heat',
+    title: '白热',
+    coverFile: '白热.jpg',
+    description: '工程内含 SVP、USTX、UST、MIDI、伴奏与示例音频。',
+    formats: ['SVP', 'USTX', 'MIDI'],
+    size: '9.7 MB',
+    updated: '2026.11.28',
+    href: `${localDownloadBase}/白热.zip`,
+  },
+  {
+    id: 'qing-chi',
+    title: '情痴',
+    coverFile: '情痴.jpg',
+    description: '工程内含 SVP、USTX、UST、MIDI 与伴奏。',
+    formats: ['SVP', 'USTX', 'MIDI'],
+    size: '5.5 MB',
+    updated: '2026.11.28',
+    href: `${localDownloadBase}/情痴.zip`,
+  },
   {
     id: 'pi-ju-wo',
     title: '譬如我',
